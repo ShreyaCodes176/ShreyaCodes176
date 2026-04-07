@@ -15,14 +15,12 @@ I’m continuously building my technical skill set and working towards becoming 
 ## Projects Highlight  
 
 ### 🛒 E-Commerce Customer Churn Analysis
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=ShreyaCodes176&repo=ECommerce-Customer-Churn-Analysis&theme=tokyonight)](https://github.com/ShreyaCodes176/ECommerce-Customer-Churn-Analysis)
 
 - Analyzed customer behavior to identify patterns leading to churn  
 - Performed **data cleaning, EDA, and visualization**  
 - Used **Pandas, NumPy, Matplotlib, Power BI/Tableau**   
 
 ### 🏎️ Formula 1 Race Data Analysis 
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=ShreyaCodes176&repo=F1-Data-analytics&theme=tokyonight)](https://github.com/ShreyaCodes176/F1-Data-analytics)
 
 - Explored historical **F1 race and driver performance data**  
 - Conducted **EDA to uncover trends**  
@@ -30,7 +28,6 @@ I’m continuously building my technical skill set and working towards becoming 
 - Focused on **data storytelling and visualization**  
 
 ### 🌐 Network Traffic Analyzer
-[![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=ShreyaCodes176&repo=network-traffic-analyzer&theme=tokyonight)](https://github.com/ShreyaCodes176/network-traffic-analyzer)
 
 - Analyzed packets using **Wireshark**  
 - Visualised networks using **Google Earth Pro**  
