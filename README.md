@@ -9,7 +9,7 @@ I have practical experience in **data visualization and analysis**, using tools 
 
 I enjoy designing using **Figma and Canva**, and I’m currently working on college club-related projects.  
 
-I’m continuously building my technical skill set and working towards becoming a **Data Analyst**.  
+I’m continuously building my technical skill set and working towards becoming a **Data Engineer**.  
 
 ---
 
