@@ -13,7 +13,7 @@ While I have the skill set for a **Data Analyst** ,I’m continuously building m
 
 ---
 
-## 🛠️ Tech Stack  
+## Tech Stack  
 
 ### Programming Languages  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
@@ -49,7 +49,7 @@ While I have the skill set for a **Data Analyst** ,I’m continuously building m
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white) ![WireShark](https://img.shields.io/badge/WireShark-1DA0D7?style=for-the-badge&logo=wireshark&logoColor=white) 
 
 ---
-## 📊 GitHub Stats:
+## GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=ShreyaCodes176&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=ShreyaCodes176&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ShreyaCodes176&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
@@ -63,20 +63,20 @@ While I have the skill set for a **Data Analyst** ,I’m continuously building m
 - Developed an OpenCV pipeline that analysed pixels, warped perspective, regenerated pixels and delivered video outputs.  
 - Used **OpenCV, Numpy** 
 
-### 🛒 E-Commerce Customer Churn Analysis [View Here](https://github.com/ShreyaCodes176/ECommerce-Customer-Churn-Analysis)
+### E-Commerce Customer Churn Analysis [View Here](https://github.com/ShreyaCodes176/ECommerce-Customer-Churn-Analysis)
 
 - Analyzed customer behavior to identify patterns leading to churn  
 - Performed **data cleaning, EDA, and visualization**  
 - Used **Pandas, NumPy, Matplotlib, Power BI/Tableau**   
 
-### 🏎️ Formula 1 Race Data Analysis [View Here](https://github.com/ShreyaCodes176/F1-Data-Analytics)
+### Formula 1 Race Data Analysis [View Here](https://github.com/ShreyaCodes176/F1-Data-Analytics)
 
 - Explored historical **F1 race and driver performance data**  
 - Conducted **EDA to uncover trends**  
 - Built a **predictive model for race winners based on qualifying position**  
 - Focused on **data storytelling and visualization**  
 
-### 🌐 Network Traffic Analyzer [View Here](https://github.com/ShreyaCodes176/Network-Traffic-Analyzer)
+### Network Traffic Analyzer [View Here](https://github.com/ShreyaCodes176/Network-Traffic-Analyzer)
 
 - Analyzed packets using **Wireshark**  
 - Visualised networks using **Google Earth Pro**  
@@ -85,7 +85,7 @@ While I have the skill set for a **Data Analyst** ,I’m continuously building m
 
 ---
 
-## 🌐 Socials
+## Socials
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedn&logoColor=white)](https://www.linkedin.com/in/shreya-ghoshal-94aab0261/)
 [![GitHub](https://img.shields.io/badge/GitHub-ffffff?logo=github&logoColor=black)](https://github.com/ShreyaCodes176/) 
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shreya.ghoshal176@gmail.com) 
