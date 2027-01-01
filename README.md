@@ -1,15 +1,23 @@
 # Hi, I'm Shreya Ghoshal!
 I’m a **BCA student specializing in Data Science**, passionate about telling businees stories using numbers, graphs and data. I am currently focusing on learning new skills, strengthening my problem-solving skills through hands-on projects, and polishing my skill set.  
 
-I enjoy working across both **programming, data pieplines and analytics**, with a strong foundation in **Python, Java, C, C++ and R**, along with **SQL, MongoDB and Redis** for data handling.
+My field of expertise is in **competitive programming, engineering data pipelines and producing analytical outcomes**, with a strong foundation in **Python, Java, C, C++ and R**, along with **SQL, MongoDB and Redis** for data handling.
 
-I have adept practical knowledge of BI Tools like **Tableau** and **PowerBI**, and have used these skills for my projects and internships.
+I have adept practical knowledge of BI Tools like **Tableau** and **PowerBI**, and know how to deliver facts, numbers, business decisions and business stories, having used these skills for my projects and internships.
 
 I have practical experience in **data visualization and analysis**, using tools and libraries to explore datasets, identify patterns, and present insights effectively. My GitHub reflects my journey of continuous learning through academic work, coding practice, and real-world end-to-end projects.    
 
-I enjoy designing as well, using **Figma and Canva**, and I’m currently working on college club-related projects.  
+I enjoy designing as well, using **Figma and Canva**, and I’m currently working on college club-related projects for experience.  
 
 While I have the skill set for a **Data Analyst** ,I’m continuously building my technical skill set and working towards becoming a **Data Engineer** and/or a **ML Engineer**.  
+
+For information related to my academics and extra-curriculars, please visit my LinkedIn.
+
+---
+
+
+## Socials
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedn&logoColor=white)](https://www.linkedin.com/in/shreya-ghoshal-94aab0261/) [![GitHub](https://img.shields.io/badge/GitHub-ffffff?logo=github&logoColor=black)](https://github.com/ShreyaCodes176/)  [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shreya.ghoshal176@gmail.com) 
 
 ---
 
@@ -81,12 +89,5 @@ While I have the skill set for a **Data Analyst** ,I’m continuously building m
 - Visualised networks using **Google Earth Pro**  
 - Identified traffic patterns and anomalies  
 - Strengthened understanding of **network protocols**  
-
----
-
-## Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedn&logoColor=white)](https://www.linkedin.com/in/shreya-ghoshal-94aab0261/)
-[![GitHub](https://img.shields.io/badge/GitHub-ffffff?logo=github&logoColor=black)](https://github.com/ShreyaCodes176/) 
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shreya.ghoshal176@gmail.com) 
 
 
